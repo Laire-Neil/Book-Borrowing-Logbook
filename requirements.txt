@@ -1,0 +1,5 @@
+qrcode
+Pillow
+tkcalendar
+opencv-python
+pyzbar

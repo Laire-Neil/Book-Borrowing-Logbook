@@ -1,0 +1,4 @@
+student_id,student_name,book_title,borrow_date,return_date,actual_return,status
+2023001,Juan Dela Cruz,Introduction to Python,2025-11-20,2025-11-27,,BORROWED
+2023002,Maria Santos,Data Structures and Algorithms,2025-10-10,2025-10-17,2025-10-15,RETURNED
+2023003,Mark Reyes,Database Systems,2025-11-01,2025-11-08,,BORROWED

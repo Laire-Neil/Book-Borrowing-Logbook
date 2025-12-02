@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+library_logbook.db
+.vscode/
+*.sqlite3
